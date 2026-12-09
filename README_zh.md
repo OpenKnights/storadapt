@@ -21,6 +21,8 @@
 
 ## 📦 安装
 
+Storadapt 以 ES 模块发布并提供 TypeScript 类型声明。请使用 `import` 加载包。
+
 ```bash
 npm install storadapt
 # or
@@ -28,6 +30,8 @@ pnpm install storadapt
 # or
 yarn install storadapt
 ```
+
+在仓库中运行示例时，将文件路径传给 `pnpm play`，例如 `pnpm play playground/memory-storage.ts`。
 
 ## 🚀 快速开始
 

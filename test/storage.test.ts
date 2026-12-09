@@ -12,8 +12,7 @@ describe('Storadapt Storage', () => {
   beforeEach(() => {
     store = {}
     mockAdapter = {
-      getItem: (key: string) =>
-        store[key] !== null && store[key] !== undefined ? store[key] : null,
+      getItem: (key: string) => store[key] ?? null,
       setItem: (key: string, value: string) => {
         store[key] = value
       },

@@ -21,6 +21,8 @@
 
 ## 📦 Installation
 
+Storadapt ships ES modules and TypeScript declarations. Use `import` to load the package.
+
 ```bash
 npm install storadapt
 # or
@@ -28,6 +30,8 @@ pnpm install storadapt
 # or
 yarn install storadapt
 ```
+
+To run a playground example from the repository, pass its path to `pnpm play`, for example `pnpm play playground/memory-storage.ts`.
 
 ## 🚀 Quick Start
 

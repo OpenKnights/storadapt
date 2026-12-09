@@ -81,7 +81,7 @@ const testStorageLength = () => {
 }
 
 const testKeyRaw = () => {
-  console.log(`🚀 ~ testKeyRaw:`, nodeStoradapt.key(2, { defaultValue: '666' }))
+  console.log(`🚀 ~ testKeyRaw:`, nodeStoradapt.key(2))
 }
 
 const testKeyDefaultValue = () => {
